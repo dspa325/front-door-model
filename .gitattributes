@@ -1,0 +1,14 @@
+# Файлы SolidWorks и вложения — двоичные: без преобразования концов строк и без попыток сравнения
+*.sldprt binary
+*.SLDPRT binary
+*.sldasm binary
+*.SLDASM binary
+*.slddrw binary
+*.SLDDRW binary
+*.dxf binary
+*.pdf binary
+*.jpg binary
+*.JPG binary
+*.jpeg binary
+*.png binary
+*.p2m binary

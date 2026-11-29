@@ -1,0 +1,21 @@
+"SurfaceFinishShaderType" 0
+"blurryReflections" off
+"bumpStrength" 0
+"col1" 1 1 1
+color texture "color_texname" "X:\[Solidworks]\Textures\Grafit_antratsyt.jpg"
+"diffuse_factor" 1
+"displacementDistance" 0.001
+"doubleSided" on
+"initTextureHeight" 2.5
+"initTextureWidth" 1
+"luminousIntensity" 0
+"mtl_ior" 1
+"num_cols" 0
+"reflectivity" 0.02
+"refractionRoughness" 0
+"roughness" 0.3
+"specular_color" 1 1 1
+"specular_factor" 0.15
+"swP2M" on
+"sw_shader" texture
+"transparency" 0
